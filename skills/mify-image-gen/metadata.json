@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "organization": "MIFY",
+  "date": "May 2026",
+  "abstract": "Image generation skill using SiliconFlow API. Supports FLUX, Stable Diffusion, and Kolors models for text-to-image generation.",
+  "references": [
+    "https://siliconflow.cn",
+    "https://docs.siliconflow.cn/api-reference/images/generations"
+  ]
+}
